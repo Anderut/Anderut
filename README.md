@@ -1,4 +1,9 @@
-## Hi there 👋
+##             Hi 👋
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://media1.tenor.com/m/yjOhpgGcGFwAAAAC/hacking-cyberpunk2077.gif">
+ <source media="(prefers-color-scheme: light)" srcset="YOUR-LIGHTMODE-IMAGE">
+ <img alt="YOUR-ALT-TEXT" src="YOUR-DEFAULT-IMAGE">
+</picture>
 
 <!--
 **Anderut/Anderut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
