@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=35&pause=700&color=940000&center=true&vCenter=true&width=600&lines=Welcome,+Choomba" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=40&pause=700&color=940000&center=true&vCenter=true&width=600&lines=Welcome,+Choomba" alt="Typing SVG" />
 
 <div align="center"> <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://media1.tenor.com/m/yjOhpgGcGFwAAAAC/hacking-cyberpunk2077.gif">
@@ -15,6 +15,10 @@
 <div align="left">
  
 ## About me :
+
+I'm currently learning: **C++**, **C#**
+
+How to reach me: kulikartem2007@gmail.com
 
 
 
